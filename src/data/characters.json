@@ -1,0 +1,1388 @@
+[
+  {
+    "id": "hachuping",
+    "name": "하츄핑",
+    "seasons": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "image": "/images/characters/season1/hachuping.webp"
+  },
+  {
+    "id": "baroping",
+    "name": "바로핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/baroping.webp"
+  },
+  {
+    "id": "azaping",
+    "name": "아자핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/azaping.webp"
+  },
+  {
+    "id": "chachaping",
+    "name": "차차핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/chachaping.webp"
+  },
+  {
+    "id": "lalaping",
+    "name": "라라핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/lalaping.webp"
+  },
+  {
+    "id": "haeping",
+    "name": "해핑",
+    "seasons": [
+      1,
+      6
+    ],
+    "image": "/images/characters/season1/haeping.png"
+  },
+  {
+    "id": "cube-07",
+    "name": "키키핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-07.png"
+  },
+  {
+    "id": "cube-08",
+    "name": "아잉핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-08.png"
+  },
+  {
+    "id": "cube-09",
+    "name": "부끄핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-09.png"
+  },
+  {
+    "id": "cube-10",
+    "name": "부투핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-10.png"
+  },
+  {
+    "id": "cube-11",
+    "name": "깜빡핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-11.png"
+  },
+  {
+    "id": "cube-12",
+    "name": "띠용핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-12.png"
+  },
+  {
+    "id": "cube-13",
+    "name": "주르핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-13.png"
+  },
+  {
+    "id": "cube-14",
+    "name": "차나핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-14.png"
+  },
+  {
+    "id": "cube-15",
+    "name": "따라핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-15.png"
+  },
+  {
+    "id": "cube-16",
+    "name": "나르핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-16.png"
+  },
+  {
+    "id": "cube-17",
+    "name": "무셔핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-17.png"
+  },
+  {
+    "id": "cube-18",
+    "name": "투투핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-18.png"
+  },
+  {
+    "id": "cube-19",
+    "name": "차캐핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-19.png"
+  },
+  {
+    "id": "cube-20",
+    "name": "떠벌핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-20.png"
+  },
+  {
+    "id": "cube-21",
+    "name": "다조핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-21.png"
+  },
+  {
+    "id": "cube-22",
+    "name": "화나핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-22.png"
+  },
+  {
+    "id": "cube-23",
+    "name": "시러핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-23.png"
+  },
+  {
+    "id": "cube-24",
+    "name": "바네핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-24.png"
+  },
+  {
+    "id": "cube-25",
+    "name": "악동핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-25.png"
+  },
+  {
+    "id": "cube-26",
+    "name": "덜덜핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-26.png"
+  },
+  {
+    "id": "cube-27",
+    "name": "그림핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-27.png"
+  },
+  {
+    "id": "cube-28",
+    "name": "무거핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-28.png"
+  },
+  {
+    "id": "cube-29",
+    "name": "꺼꿀핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-29.png"
+  },
+  {
+    "id": "cube-30",
+    "name": "씽씽핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-30.png"
+  },
+  {
+    "id": "cube-31",
+    "name": "베베핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-31.png"
+  },
+  {
+    "id": "cube-32",
+    "name": "코자핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-32.png"
+  },
+  {
+    "id": "cube-33",
+    "name": "딱풀핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-33.png"
+  },
+  {
+    "id": "cube-34",
+    "name": "모야핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-34.png"
+  },
+  {
+    "id": "cube-35",
+    "name": "토이핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-35.png"
+  },
+  {
+    "id": "cube-36",
+    "name": "또까핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-36.png"
+  },
+  {
+    "id": "cube-37",
+    "name": "플라핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-37.png"
+  },
+  {
+    "id": "cube-38",
+    "name": "노라핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-38.png"
+  },
+  {
+    "id": "cube-39",
+    "name": "노리핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-39.png"
+  },
+  {
+    "id": "cube-40",
+    "name": "아휴핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-40.png"
+  },
+  {
+    "id": "cube-41",
+    "name": "똑똑핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-41.png"
+  },
+  {
+    "id": "cube-42",
+    "name": "꽁꽁핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-42.png"
+  },
+  {
+    "id": "cube-43",
+    "name": "찌릿핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-43.png"
+  },
+  {
+    "id": "cube-44",
+    "name": "홀로핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-44.png"
+  },
+  {
+    "id": "cube-45",
+    "name": "앙대핑",
+    "seasons": [
+      1
+    ],
+    "image": "/images/characters/season1/cube-45.png"
+  },
+  {
+    "id": "s2-02",
+    "name": "조아핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-02.webp"
+  },
+  {
+    "id": "s2-03",
+    "name": "방글핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-03.webp"
+  },
+  {
+    "id": "s2-04",
+    "name": "믿어핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-04.webp"
+  },
+  {
+    "id": "s2-05",
+    "name": "까르핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-05.png"
+  },
+  {
+    "id": "s2-06",
+    "name": "아야핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-06.png"
+  },
+  {
+    "id": "s2-07",
+    "name": "소원핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-07.png"
+  },
+  {
+    "id": "s2-08",
+    "name": "토닥핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-08.png"
+  },
+  {
+    "id": "s2-09",
+    "name": "쪼꼼핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-09.png"
+  },
+  {
+    "id": "s2-10",
+    "name": "싹싹핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-10.png"
+  },
+  {
+    "id": "s2-11",
+    "name": "맛나핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-11.png"
+  },
+  {
+    "id": "s2-12",
+    "name": "포근핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-12.png"
+  },
+  {
+    "id": "s2-13",
+    "name": "메모핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-13.png"
+  },
+  {
+    "id": "s2-14",
+    "name": "다해핑",
+    "seasons": [
+      2,
+      3
+    ],
+    "image": "/images/characters/season2/s2-14.png"
+  },
+  {
+    "id": "s2-15",
+    "name": "공쥬핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-15.png"
+  },
+  {
+    "id": "s2-16",
+    "name": "짝짝핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-16.png"
+  },
+  {
+    "id": "s2-17",
+    "name": "주네핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-17.png"
+  },
+  {
+    "id": "s2-18",
+    "name": "뚝딱핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-18.png"
+  },
+  {
+    "id": "s2-19",
+    "name": "발레핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-19.png"
+  },
+  {
+    "id": "s2-20",
+    "name": "원더핑",
+    "seasons": [
+      2
+    ],
+    "image": "/images/characters/season2/s2-20.png"
+  },
+  {
+    "id": "s3-02",
+    "name": "꾸래핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-02.webp"
+  },
+  {
+    "id": "s3-03",
+    "name": "나나핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-03.webp"
+  },
+  {
+    "id": "s3-04",
+    "name": "솔찌핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-04.webp"
+  },
+  {
+    "id": "s3-05",
+    "name": "행운핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-05.png"
+  },
+  {
+    "id": "s3-06",
+    "name": "빨리핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-06.png"
+  },
+  {
+    "id": "s3-07",
+    "name": "얌얌핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-07.png"
+  },
+  {
+    "id": "s3-08",
+    "name": "뜨거핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-08.png"
+  },
+  {
+    "id": "s3-09",
+    "name": "삐뽀핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-09.png"
+  },
+  {
+    "id": "s3-10",
+    "name": "힘내핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-10.png"
+  },
+  {
+    "id": "s3-11",
+    "name": "고쳐핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-11.webp"
+  },
+  {
+    "id": "s3-12",
+    "name": "아라핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-12.png"
+  },
+  {
+    "id": "s3-13",
+    "name": "패션핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-13.png"
+  },
+  {
+    "id": "s3-14",
+    "name": "꼼딱핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-14.png"
+  },
+  {
+    "id": "s3-15",
+    "name": "퐁당핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-15.png"
+  },
+  {
+    "id": "s3-16",
+    "name": "파티핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-16.png"
+  },
+  {
+    "id": "s3-17",
+    "name": "꾸며핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-17.png"
+  },
+  {
+    "id": "s3-18",
+    "name": "삐짐핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-18.png"
+  },
+  {
+    "id": "s3-19",
+    "name": "아아핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-19.png"
+  },
+  {
+    "id": "s3-20",
+    "name": "빙글핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-20.webp"
+  },
+  {
+    "id": "s3-21",
+    "name": "간호핑",
+    "seasons": [
+      3
+    ],
+    "image": "/images/characters/season3/s3-21.png"
+  },
+  {
+    "id": "s4-02",
+    "name": "샤샤핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-02.webp"
+  },
+  {
+    "id": "s4-03",
+    "name": "포실핑",
+    "seasons": [
+      4,
+      6
+    ],
+    "image": "/images/characters/season4/s4-03.webp"
+  },
+  {
+    "id": "s4-04",
+    "name": "말랑핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-04.webp"
+  },
+  {
+    "id": "s4-05",
+    "name": "새콤핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-05.webp"
+  },
+  {
+    "id": "s4-06",
+    "name": "달콤핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-06.webp"
+  },
+  {
+    "id": "s4-07",
+    "name": "캔디핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-07.webp"
+  },
+  {
+    "id": "s4-08",
+    "name": "머랭핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-08.png"
+  },
+  {
+    "id": "s4-09",
+    "name": "샌드핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-09.png"
+  },
+  {
+    "id": "s4-10",
+    "name": "또너핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-10.png"
+  },
+  {
+    "id": "s4-11",
+    "name": "와플핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-11.webp"
+  },
+  {
+    "id": "s4-12",
+    "name": "롤리핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-12.png"
+  },
+  {
+    "id": "s4-13",
+    "name": "마카핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-13.png"
+  },
+  {
+    "id": "s4-14",
+    "name": "핫케핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-14.webp"
+  },
+  {
+    "id": "s4-15",
+    "name": "커핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-15.webp"
+  },
+  {
+    "id": "s4-16",
+    "name": "머핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-16.webp"
+  },
+  {
+    "id": "s4-17",
+    "name": "요거핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-17.png"
+  },
+  {
+    "id": "s4-18",
+    "name": "눈꽃핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-18.png"
+  },
+  {
+    "id": "s4-19",
+    "name": "푸딩핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-19.png"
+  },
+  {
+    "id": "s4-20",
+    "name": "멜로핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-20.webp"
+  },
+  {
+    "id": "s4-21",
+    "name": "쪼꼬핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-21.webp"
+  },
+  {
+    "id": "s4-22",
+    "name": "뿌뿌핑",
+    "seasons": [
+      4
+    ],
+    "image": "/images/characters/season4/s4-22.png"
+  },
+  {
+    "id": "s5-02",
+    "name": "빛나핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-02.webp"
+  },
+  {
+    "id": "s5-03",
+    "name": "초롱핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-03.webp"
+  },
+  {
+    "id": "s5-04",
+    "name": "빤짝핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-04.webp"
+  },
+  {
+    "id": "s5-05",
+    "name": "왕자핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-05.png"
+  },
+  {
+    "id": "s5-06",
+    "name": "오로라핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-06.jpg"
+  },
+  {
+    "id": "s5-07",
+    "name": "깡총핑",
+    "seasons": [
+      5,
+      6
+    ],
+    "image": "/images/characters/season5/s5-07.webp"
+  },
+  {
+    "id": "s5-08",
+    "name": "훌라핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-08.jpg"
+  },
+  {
+    "id": "s5-09",
+    "name": "나눔핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-09.webp"
+  },
+  {
+    "id": "s5-10",
+    "name": "딩동핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-10.webp"
+  },
+  {
+    "id": "s5-11",
+    "name": "나그네핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-11.jpg"
+  },
+  {
+    "id": "s5-12",
+    "name": "고고핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-12.jpg"
+  },
+  {
+    "id": "s5-13",
+    "name": "뿌쵸핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-13.webp"
+  },
+  {
+    "id": "s5-14",
+    "name": "고마핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-14.webp"
+  },
+  {
+    "id": "s5-15",
+    "name": "아롱핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-15.webp"
+  },
+  {
+    "id": "s5-16",
+    "name": "다롱핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-16.webp"
+  },
+  {
+    "id": "s5-17",
+    "name": "뽀송핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-17.webp"
+  },
+  {
+    "id": "s5-18",
+    "name": "유리핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-18.webp"
+  },
+  {
+    "id": "s5-19",
+    "name": "함께핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-19.webp"
+  },
+  {
+    "id": "s5-20",
+    "name": "댄스핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-20.webp"
+  },
+  {
+    "id": "s5-21",
+    "name": "여우핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-21.webp"
+  },
+  {
+    "id": "s5-22",
+    "name": "루루핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-22.jpg"
+  },
+  {
+    "id": "s5-23",
+    "name": "몰래핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-23.jpg"
+  },
+  {
+    "id": "s5-24",
+    "name": "뽀뽀핑",
+    "seasons": [
+      5
+    ],
+    "image": "/images/characters/season5/s5-24.jpg"
+  },
+  {
+    "id": "s6-02",
+    "name": "사뿐핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-02.webp"
+  },
+  {
+    "id": "s6-03",
+    "name": "아름핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-03.webp"
+  },
+  {
+    "id": "s6-04",
+    "name": "뽀니핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-04.webp"
+  },
+  {
+    "id": "s6-05",
+    "name": "이클립스핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-05.png"
+  },
+  {
+    "id": "s6-06",
+    "name": "다이아나핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-06.png"
+  },
+  {
+    "id": "s6-07",
+    "name": "뽀득핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-07.png"
+  },
+  {
+    "id": "s6-08",
+    "name": "차밍핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-08.png"
+  },
+  {
+    "id": "s6-09",
+    "name": "나비핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-09.png"
+  },
+  {
+    "id": "s6-10",
+    "name": "실크핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-10.png"
+  },
+  {
+    "id": "s6-11",
+    "name": "스노우핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-11.png"
+  },
+  {
+    "id": "s6-12",
+    "name": "이슬핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-12.png"
+  },
+  {
+    "id": "s6-13",
+    "name": "쿨쿨핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-13.png"
+  },
+  {
+    "id": "s6-14",
+    "name": "슈슈핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-14.png"
+  },
+  {
+    "id": "s6-15",
+    "name": "롱롱핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-15.png"
+  },
+  {
+    "id": "s6-16",
+    "name": "큐핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-16.png"
+  },
+  {
+    "id": "s6-17",
+    "name": "야옹핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-17.png"
+  },
+  {
+    "id": "s6-18",
+    "name": "샤를핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-18.png"
+  },
+  {
+    "id": "s6-19",
+    "name": "트롯핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-19.png"
+  },
+  {
+    "id": "s6-20",
+    "name": "깨굴핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-20.png"
+  },
+  {
+    "id": "s6-21",
+    "name": "젠틀핑",
+    "seasons": [
+      6
+    ],
+    "image": "/images/characters/season6/s6-21.png"
+  },
+  {
+    "id": "s7-02",
+    "name": "레몬핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-02.webp"
+  },
+  {
+    "id": "s7-03",
+    "name": "체리핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-03.webp"
+  },
+  {
+    "id": "s7-04",
+    "name": "라임핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-04.webp"
+  },
+  {
+    "id": "s7-05",
+    "name": "뮤즈핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-05.png"
+  },
+  {
+    "id": "s7-06",
+    "name": "디바핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-06.png"
+  },
+  {
+    "id": "s7-07",
+    "name": "쏭쏭핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-07.jpg"
+  },
+  {
+    "id": "s7-08",
+    "name": "티키핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-08.png"
+  },
+  {
+    "id": "s7-09",
+    "name": "타카핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-09.png"
+  },
+  {
+    "id": "s7-10",
+    "name": "낭낭핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-10.png"
+  },
+  {
+    "id": "s7-11",
+    "name": "아서핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-11.png"
+  },
+  {
+    "id": "s7-12",
+    "name": "팡팡핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-12.jpg"
+  },
+  {
+    "id": "s7-13",
+    "name": "코디핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-13.jpg"
+  },
+  {
+    "id": "s7-14",
+    "name": "빠밤핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-14.png"
+  },
+  {
+    "id": "s7-15",
+    "name": "잉잉핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-15.jpg"
+  },
+  {
+    "id": "s7-16",
+    "name": "앙앙핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-16.jpg"
+  },
+  {
+    "id": "s7-17",
+    "name": "아리아핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-17.jpg"
+  },
+  {
+    "id": "s7-18",
+    "name": "냐냥핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-18.png"
+  },
+  {
+    "id": "s7-19",
+    "name": "폴짝핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-19.png"
+  },
+  {
+    "id": "s7-20",
+    "name": "시고르핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-20.png"
+  },
+  {
+    "id": "s7-21",
+    "name": "마린핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-21.png"
+  },
+  {
+    "id": "s7-22",
+    "name": "비타핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-22.png"
+  },
+  {
+    "id": "s7-23",
+    "name": "포포핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-23.png"
+  },
+  {
+    "id": "s7-24",
+    "name": "불꽃핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-24.png"
+  },
+  {
+    "id": "s7-25",
+    "name": "까밍핑",
+    "seasons": [
+      7
+    ],
+    "image": "/images/characters/season7/s7-25.png"
+  }
+]
